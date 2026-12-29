@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engenharia em Bancada: peças por vídeo</title>
+<meta name="description" content="As peças e ferramentas de cada vídeo do canal Engenharia em Bancada.">
+<meta name="theme-color" content="#f2b11d">
+<link rel="icon" href="perfil.png">
+<style>
+@font-face { font-family: "Familjen Grotesk"; src: url(familjen.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+body { background: #f2b11d; color: #23211f; font: 500 17px/1.45 "Familjen Grotesk", system-ui, sans-serif; }
+main { max-width: 620px; margin: 0 auto; padding: 28px 20px 48px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+header img { width: 60px; height: 60px; }
+h1 { font-size: 30px; line-height: 1; letter-spacing: -.03em; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #23211f; outline-offset: 3px; }
+#aviso { background: #23211f; color: #f4f0e6; padding: 12px 16px; margin-bottom: 20px; }
+section { border-top: 5px solid #23211f; padding: 16px 0 28px; }
+h2 { font-size: 24px; line-height: 1.1; letter-spacing: -.02em; margin-bottom: 4px; }
+.ver { display: inline-block; padding: 8px 0; }
+ul { list-style: none; padding: 0; margin-top: 8px; display: grid; gap: 10px; }
+li { background: #f4f0e6; padding: 14px 16px; }
+h3 { font-size: 19px; line-height: 1.2; margin-bottom: 4px; }
+.comprar { display: block; background: #23211f; color: #fff; text-align: center; font-weight: 700; padding: 12px; margin-top: 12px; }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="perfil.png" alt=""><div><h1>Engenharia em Bancada</h1><p>Peças e ferramentas, por vídeo</p></div></header>
+  <p id="aviso" hidden><strong>Publicidade: links de afiliado.</strong> Se você comprar por eles, o canal recebe comissão.</p>
+  <div id="lista"><noscript>Ative o JavaScript para ver a lista.</noscript></div>
+</main>
+<script>
+// Vídeo sem link ainda não foi publicado e só aparece com ?previa no endereço.
+const el = (tag, texto, classe) => {
+  const e = document.createElement(tag);
+  if (texto) e.textContent = texto;
+  if (classe) e.className = classe;
+  return e;
+};
+const ancora = (texto, url, classe, rel) => {
+  const a = el("a", texto, classe);
+  a.href = url; a.target = "_blank"; a.rel = rel;
+  return a;
+};
+const lista = document.getElementById("lista");
+fetch("itens.json").then(r => { if (!r.ok) throw r.status; return r.json(); }).then(({ videos }) => {
+  const previa = new URLSearchParams(location.search).has("previa");
+  const visiveis = videos.filter(v => v.video || previa).sort((a, b) => b.numero - a.numero);
+  document.getElementById("aviso").hidden = !visiveis.some(v => v.itens.some(i => i.link));
+  for (const v of visiveis) {
+    const s = el("section");
+    s.id = "v" + v.numero;
+    s.append(el("h2", `Vídeo ${v.numero}. ${v.titulo}`));
+    if (v.video) s.append(ancora("Ver o vídeo", v.video, "ver", "noopener"));
+    const ul = el("ul");
+    for (const i of v.itens) {
+      const li = el("li");
+      li.append(el("h3", i.nome), el("p", i.nota));
+      if (i.link) li.append(ancora(`Ver ${i.loja ? "no site: " + i.loja : "na loja"} (link de afiliado)`, i.link, "comprar", "sponsored noopener"));
+      ul.append(li);
+    }
+    s.append(ul);
+    lista.append(s);
+  }
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}).catch(() => { lista.textContent = "Não deu para carregar a lista. Recarregue a página."; });
+</script>
+</body>
+</html>

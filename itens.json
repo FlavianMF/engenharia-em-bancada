@@ -1,0 +1,57 @@
+{
+  "videos": [
+    {
+      "numero": 1,
+      "titulo": "Quatro camadas fora da GPU",
+      "video": "https://www.youtube.com/shorts/jyWfjTw0bwg",
+      "itens": [
+        { "nome": "Placa de vídeo com mais memória", "nota": "Olhe primeiro os GB de VRAM: o modelo e o contexto precisam caber juntos. Antes de comprar, teste um contexto menor.", "loja": null, "link": null }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "O fio que mata o I2C",
+      "video": "https://www.youtube.com/shorts/UDGZOEjI730",
+      "itens": [
+        { "nome": "Kit de resistores", "nota": "Confira se traz 2,2 kΩ e 4,7 kΩ, os dois valores do vídeo.", "loja": null, "link": null },
+        { "nome": "Analisador lógico USB", "nota": "Mostra se o sensor respondeu. Não mostra a curva de subida do sinal: para isso, só osciloscópio.", "loja": null, "link": null }
+      ]
+    },
+    {
+      "numero": 3,
+      "titulo": "O motor sofre mais quando está parado",
+      "video": null,
+      "itens": [
+        { "nome": "Driver de motor com limite de corrente", "nota": "Compare a tensão e a corrente do driver com as do seu motor travado, não só com as do motor livre.", "loja": null, "link": null },
+        { "nome": "Multímetro com alicate", "nota": "Precisa medir corrente contínua (DC) no alicate. Muitos modelos baratos só medem alternada.", "loja": null, "link": null }
+      ]
+    },
+    {
+      "numero": 4,
+      "titulo": "O loop que gasta a flash do ESP32 em um dia",
+      "video": null,
+      "itens": [
+        { "nome": "Módulo de memória FRAM", "nota": "Para valor que muda o tempo todo. Confira se funciona em 3,3 V.", "loja": null, "link": null },
+        { "nome": "Cartão microSD e módulo leitor", "nota": "Para registros longos. Também tem desgaste: junte várias leituras antes de gravar.", "loja": null, "link": null }
+      ]
+    },
+    {
+      "numero": 5,
+      "titulo": "Cortaram o modelo de IA e ele ainda responde",
+      "video": null,
+      "itens": [
+        { "nome": "Placa de vídeo com mais memória", "nota": "Compare o tamanho do arquivo do modelo com os GB da placa e deixe folga para a conversa.", "loja": null, "link": null }
+      ]
+    },
+    {
+      "numero": 6,
+      "titulo": "Liga o Wi-Fi e o ESP32 reinicia",
+      "video": null,
+      "itens": [
+        { "nome": "Kit de capacitores", "nota": "Use 10 μF ou mais, perto do pino de 3,3 V. Ajuda no pico curto, não salva fonte fraca.", "loja": null, "link": null },
+        { "nome": "Regulador de 3,3 V", "nota": "De 500 mA ou mais.", "loja": null, "link": null },
+        { "nome": "Fonte de bancada", "nota": "Com leitura de corrente e limite ajustável.", "loja": null, "link": null }
+      ]
+    }
+  ]
+}
