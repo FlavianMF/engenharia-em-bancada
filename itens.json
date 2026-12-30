@@ -5,7 +5,7 @@
       "titulo": "Quatro camadas fora da GPU",
       "video": "https://www.youtube.com/shorts/jyWfjTw0bwg",
       "itens": [
-        { "nome": "Placa de vídeo com mais memória", "nota": "Olhe primeiro os GB de VRAM: o modelo e o contexto precisam caber juntos. Antes de comprar, teste um contexto menor.", "loja": null, "link": null }
+        { "nome": "Placa de vídeo com mais memória", "nota": "Olhe primeiro os GB de VRAM: o modelo e o contexto precisam caber juntos. Antes de comprar, teste um contexto menor.", "loja": "Shopee", "link": "https://s.shopee.com.br/9fNczJmcqZ" }
       ]
     },
     {
@@ -13,7 +13,7 @@
       "titulo": "O fio que mata o I2C",
       "video": "https://www.youtube.com/shorts/UDGZOEjI730",
       "itens": [
-        { "nome": "Kit de resistores", "nota": "Confira se traz 2,2 kΩ e 4,7 kΩ, os dois valores do vídeo.", "loja": null, "link": null },
+        { "nome": "Kit de eletrônica", "nota": "Confira se traz resistores de 2,2 kΩ e 4,7 kΩ, os dois valores do vídeo.", "loja": "Shopee", "link": "https://s.shopee.com.br/4fyx2Dpy7M" },
         { "nome": "Analisador lógico USB", "nota": "Mostra se o sensor respondeu. Não mostra a curva de subida do sinal: para isso, só osciloscópio.", "loja": null, "link": null }
       ]
     },
@@ -40,7 +40,7 @@
       "titulo": "Cortaram o modelo de IA e ele ainda responde",
       "video": null,
       "itens": [
-        { "nome": "Placa de vídeo com mais memória", "nota": "Compare o tamanho do arquivo do modelo com os GB da placa e deixe folga para a conversa.", "loja": null, "link": null }
+        { "nome": "Placa de vídeo com mais memória", "nota": "Compare o tamanho do arquivo do modelo com os GB da placa e deixe folga para a conversa.", "loja": "Shopee", "link": "https://s.shopee.com.br/9fNczJmcqZ" }
       ]
     },
     {
