@@ -52,6 +52,14 @@
         { "nome": "Regulador de 3,3 V", "nota": "De 500 mA ou mais.", "loja": null, "link": null },
         { "nome": "Fonte de bancada", "nota": "Com leitura de corrente e limite ajustável.", "loja": null, "link": null }
       ]
+    },
+    {
+      "numero": 8,
+      "titulo": "Faltou luz no meio da atualização",
+      "video": null,
+      "itens": [
+        { "nome": "Placa ESP32", "nota": "Confira se tem 4 MB de flash ou mais: o programa atual e o novo precisam caber juntos.", "loja": "Shopee", "link": "https://s.shopee.com.br/9V4CmpIVRF" }
+      ]
     }
   ]
 }
