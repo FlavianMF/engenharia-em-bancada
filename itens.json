@@ -20,7 +20,7 @@
     {
       "numero": 3,
       "titulo": "O motor sofre mais quando está parado",
-      "video": null,
+      "video": "https://www.youtube.com/shorts/guX84ceuoUo",
       "itens": [
         { "nome": "Driver de motor com limite de corrente", "nota": "Compare a tensão e a corrente do driver com as do seu motor travado, não só com as do motor livre.", "loja": null, "link": null },
         { "nome": "Multímetro com alicate", "nota": "Precisa medir corrente contínua (DC) no alicate. Muitos modelos baratos só medem alternada.", "loja": "Shopee", "link": "https://s.shopee.com.br/1D7TvDztc" }
